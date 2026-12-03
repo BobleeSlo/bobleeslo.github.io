@@ -4,3 +4,7 @@ theme: jekyll-theme-primer
 markdown: kramdown
 kramdown:
   input: GFM
+url: https://bobleeslo.github.io
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
